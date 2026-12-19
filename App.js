@@ -8,8 +8,6 @@ import HomeScreen from './src/screens/HomeScreen'; // New screen for Converter
 import ChatScreen from './src/screens/ChatScreen'; // New screen for Chatbot
 import dataset from './src/constants/ingredients.json';
 
-export const GEMINI_API_KEY = 'AIzaSyCobW0aUWzTnhSjQ8qH13TqtDbGMqh_DhI';
-
 const Stack = createStackNavigator();
 
 export default function App() {

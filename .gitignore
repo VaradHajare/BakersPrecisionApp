@@ -39,6 +39,7 @@ android/app/build/
 android/.gradle/
 *.apk
 android/gradle.properties
+android/app/src/main/assets/index.android.bundle
 
 # IntelliJ IDEA project files
 .idea/

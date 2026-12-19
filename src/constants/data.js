@@ -54,5 +54,5 @@ export const MEASUREMENT_STANDARDS = {
     },
   };
   
-  export const SPOONACULAR_API_KEY = '90bab5a0e1d14338871244039b3ac998';
-  export const GEMINI_API_KEY = 'AIzaSyCobW0aUWzTnhSjQ8qH13TqtDbGMqh_DhI';
+  // Set EXPO_PUBLIC_GEMINI_API_KEY in .env (see .env.example)
+  export const GEMINI_API_KEY = process.env.EXPO_PUBLIC_GEMINI_API_KEY ?? '';

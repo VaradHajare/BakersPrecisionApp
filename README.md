@@ -22,11 +22,13 @@ grams.
 ```
 git clone https://github.com/VaradHajare/BakeryPrecisionApp
  ```  
-3. Install dependencies: 
+2. Install dependencies: 
 ```
 npm install
 ```   
-3. Run the project:
+3. Add your Gemini API key: copy `.env.example` to `.env` and set `EXPO_PUBLIC_GEMINI_API_KEY`.
+
+4. Run the project:
 ```    
 npm start
 ```    
